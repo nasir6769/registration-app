@@ -1,51 +1,105 @@
-
-<!DOCTYPE html>
-<html>
-<head>
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Student Registration</title>
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <link rel="stylesheet" href="style.css">
-
+    <link rel="stylesheet" href="style.css" />
     <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
     <script src="script.js"></script>
-</head>
-<body>
-
-<div class="container">
-    <h2>Student Registration</h2>
-
-    <form id="registrationForm" action="api/register.php" method="POST">
-
-        <label>Full Name</label>
-        <input type="text" name="name" required>
-
-        <label>Email Address</label>
-        <input type="email" name="email" required>
-
-        <label>Phone Number</label>
-        <input type="tel" name="phone" id="phone"
-               pattern="[0-9]{10}" required>
-
-        <label>Gender</label>
-        <select name="gender" required>
-            <option value="Male">Male</option>
-            <option value="Female">Female</option>
-            <option value="Other">Other</option>
-        </select>
-
-        <label>Course</label>
-        <select name="course" required>
-            <option value="B.E.">B.E.</option>
-            <option value="BCA">BCA</option>
-            <option value="B.Sc.">B.Sc.</option>
-            <option value="B.Com.">B.Com.</option>
-            <option value="MCA">MCA</option>
-        </select>
-
-        <button type="submit">Register</button>
-
-    </form>
-</div>
-
-</body>
+  </head>
+  <body class="registration-page">
+    <main class="registration-shell">
+      <aside class="registration-intro">
+        <div>
+          <p class="eyebrow">ONLINE REGISTRATION</p>
+          <h1>Student<br />registration</h1>
+          <p class="intro-copy">
+            Take the first step. Enter your details and select your course to
+            create your application form.
+          </p>
+        </div>
+        <div class="intro-note">
+          <span class="note-number">01</span>
+          <div>
+            <strong>Your details</strong>
+            <p>Have your contact details ready before you begin.</p>
+          </div>
+        </div>
+      </aside>
+      <section class="registration-card" aria-labelledby="form-title">
+        <header class="form-header">
+          <p class="section-kicker">STUDENT DETAILS</p>
+          <h2 id="form-title">Let's get started</h2>
+          <p>Complete the fields below to register. All fields are required.</p>
+        </header>
+        <form id="registrationForm" action="api/register.php" method="POST">
+          <div class="form-grid">
+            <div class="field field-wide">
+              <label for="name">Full name</label
+              ><input
+                id="name"
+                type="text"
+                name="name"
+                autocomplete="name"
+                placeholder="Enter your full name"
+                required
+              />
+            </div>
+            <div class="field field-wide">
+              <label for="email">Email address</label
+              ><input
+                id="email"
+                type="email"
+                name="email"
+                autocomplete="email"
+                placeholder="you@example.com"
+                required
+              />
+            </div>
+            <div class="field">
+              <label for="phone">Phone number</label
+              ><input
+                id="phone"
+                type="tel"
+                name="phone"
+                autocomplete="tel"
+                inputmode="numeric"
+                pattern="[0-9]{10}"
+                aria-describedby="phone-hint"
+                placeholder="10-digit number"
+                required
+              /><small id="phone-hint">Enter 10 digits, without spaces.</small>
+            </div>
+            <div class="field">
+              <label for="gender">Gender</label
+              ><select id="gender" name="gender" required>
+                <option value="" selected disabled>Select gender</option>
+                <option value="Male">Male</option>
+                <option value="Female">Female</option>
+                <option value="Other">Other</option>
+              </select>
+            </div>
+            <div class="field field-wide">
+              <label for="course">Course</label
+              ><select id="course" name="course" required>
+                <option value="" selected disabled>Select your course</option>
+                <option value="B.E.">B.E.</option>
+                <option value="BCA">BCA</option>
+                <option value="B.Sc.">B.Sc.</option>
+                <option value="B.Com.">B.Com.</option>
+                <option value="MCA">MCA</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-footer">
+            <p>Review your details before continuing.</p>
+            <button type="submit">
+              Register <span aria-hidden="true">&rarr;</span>
+            </button>
+          </div>
+        </form>
+      </section>
+    </main>
+  </body>
 </html>

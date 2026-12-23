@@ -1,201 +1,420 @@
-
 * {
-    box-sizing: border-box;
+  box-sizing: border-box;
 }
 
 body {
-    font-family: Arial, sans-serif;
-    background: #eef2f7;
-    padding: 20px;
+  font-family: Arial, sans-serif;
+  background: #eef2f7;
+  padding: 20px;
 }
 
 .container {
-    max-width: 450px;
-    margin: 40px auto;
-    padding: 30px;
-    background: white;
-    border-radius: 12px;
-    box-shadow: 0 4px 15px #0002;
+  max-width: 450px;
+  margin: 40px auto;
+  padding: 30px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px #0002;
 }
 
 h2 {
-    text-align: center;
-    color: #2563eb;
+  text-align: center;
+  color: #2563eb;
 }
 
 label {
-    display: block;
-    margin-top: 15px;
-    font-weight: bold;
+  display: block;
+  margin-top: 15px;
+  font-weight: bold;
 }
 
-input, select {
-    width: 100%;
-    padding: 12px;
-    margin-top: 6px;
-    border: 1px solid #ccc;
-    border-radius: 6px;
+input,
+select {
+  width: 100%;
+  padding: 12px;
+  margin-top: 6px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
 }
 
-button, .btn {
-    display: block;
-    width: 100%;
-    padding: 12px;
-    margin-top: 20px;
-    background: #2563eb;
-    color: white;
-    border: none;
-    border-radius: 6px;
-    cursor: pointer;
-    text-align: center;
-    text-decoration: none;
-    font-size: 16px;
+button,
+.btn {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  margin-top: 20px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  text-align: center;
+  text-decoration: none;
+  font-size: 16px;
 }
 
-button:hover, .btn:hover {
-    background: #1d4ed8;
+button:hover,
+.btn:hover {
+  background: #1d4ed8;
 }
 
 .success {
-    color: green;
+  color: green;
 }
 
 table {
-    width: 100%;
-    border-collapse: collapse;
+  width: 100%;
+  border-collapse: collapse;
 }
 
 td {
-    padding: 12px;
-    border-bottom: 1px solid #ddd;
-    overflow-wrap: anywhere;
+  padding: 12px;
+  border-bottom: 1px solid #ddd;
+  overflow-wrap: anywhere;
 }
 
 /* Application Result Page */
 
 .application {
-    max-width: 750px;
-    margin: 40px auto;
-    padding: 40px;
-    background: white;
-    border-radius: 10px;
-    box-shadow: 0 4px 20px #0002;
+  max-width: 750px;
+  margin: 40px auto;
+  padding: 40px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 20px #0002;
 }
 
 .application-header {
-    text-align: center;
-    border-bottom: 2px solid #2563eb;
-    padding-bottom: 15px;
-    margin-bottom: 25px;
+  text-align: center;
+  border-bottom: 2px solid #2563eb;
+  padding-bottom: 15px;
+  margin-bottom: 25px;
 }
 
 .application-header h1 {
-    font-size: 25px;
-    color: #1e3a8a;
+  font-size: 25px;
+  color: #1e3a8a;
 }
 
 .application-header p {
-    color: #64748b;
+  color: #64748b;
 }
 
 .success {
-    color: #15803d;
-    text-align: center;
-    background: #dcfce7;
-    padding: 12px;
-    border-radius: 6px;
+  color: #15803d;
+  text-align: center;
+  background: #dcfce7;
+  padding: 12px;
+  border-radius: 6px;
 }
 
 .application table {
-    width: 100%;
-    border-collapse: collapse;
-    margin-top: 20px;
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
 }
 
 .application th,
 .application td {
-    border: 1px solid #d1d5db;
-    padding: 15px;
-    text-align: left;
-    overflow-wrap: anywhere;
+  border: 1px solid #d1d5db;
+  padding: 15px;
+  text-align: left;
+  overflow-wrap: anywhere;
 }
 
 .application th {
-    background: #f1f5f9;
-    width: 40%;
+  background: #f1f5f9;
+  width: 40%;
 }
 
 .declaration {
-    margin-top: 30px;
-    line-height: 1.6;
+  margin-top: 30px;
+  line-height: 1.6;
 }
 
 .signature {
-    display: flex;
-    justify-content: space-between;
-    align-items: flex-end;
-    margin-top: 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-top: 40px;
 }
 
 .actions {
-    display: flex;
-    gap: 15px;
-    margin-top: 25px;
+  display: flex;
+  gap: 15px;
+  margin-top: 25px;
 }
 
 .actions button,
 .actions .btn {
-    flex: 1;
+  flex: 1;
 }
 
 /* Responsive Design */
 
 @media (max-width: 600px) {
-    .application {
-        padding: 20px;
-    }
+  .application {
+    padding: 20px;
+  }
 
-    .actions {
-        flex-direction: column;
-    }
+  .actions {
+    flex-direction: column;
+  }
 
-    .application-header h1 {
-        font-size: 20px;
-    }
+  .application-header h1 {
+    font-size: 20px;
+  }
 }
 
 /* Print Formatting */
 
 @media print {
-    body {
-        background: white;
-        margin: 0;
-        padding: 0;
-    }
+  body {
+    background: white;
+    margin: 0;
+    padding: 0;
+  }
 
-    .application {
-        width: 100%;
-        max-width: none;
-        margin: 0;
-        padding: 20px;
-        box-shadow: none;
-        border-radius: 0;
-    }
+  .application {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 20px;
+    box-shadow: none;
+    border-radius: 0;
+  }
 
-    .actions {
-        display: none;
-    }
+  .actions {
+    display: none;
+  }
 
-    .application table {
-        break-inside: avoid;
-    }
+  .application table {
+    break-inside: avoid;
+  }
 
-    .application-header {
-        color: black;
-    }
+  .application-header {
+    color: black;
+  }
 }
 
 @page {
-    size: A4;
-    margin: 15mm;
+  size: A4;
+  margin: 15mm;
+}
+/* Registration page */
+body.registration-page {
+  margin: 0;
+  min-height: 100vh;
+  padding: 32px;
+  display: grid;
+  place-items: center;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #17243a;
+  background:
+    radial-gradient(circle at 12% 10%, #dce9fc, transparent 38%), #eef2f8;
+}
+.registration-shell {
+  width: min(100%, 1040px);
+  display: grid;
+  grid-template-columns: minmax(260px, 0.8fr) minmax(0, 1.2fr);
+  overflow: hidden;
+  border-radius: 24px;
+  background: #fff;
+  box-shadow: 0 24px 70px rgba(30, 55, 93, 0.16);
+}
+.registration-intro {
+  padding: 48px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 70px;
+  color: #fff;
+  background: linear-gradient(145deg, #153568, #1d59aa);
+}
+.registration-intro .eyebrow,
+.section-kicker {
+  margin: 0 0 20px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+}
+.registration-intro .eyebrow {
+  color: #b9d8ff;
+}
+.registration-intro h1 {
+  margin: 0;
+  font-size: clamp(34px, 4vw, 48px);
+  line-height: 1.08;
+  letter-spacing: -0.04em;
+}
+.intro-copy {
+  max-width: 300px;
+  margin: 22px 0 0;
+  color: #dceaff;
+  line-height: 1.65;
+  font-size: 15px;
+}
+.intro-note {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+  padding-top: 24px;
+  border-top: 1px solid rgba(255, 255, 255, 0.25);
+}
+.note-number {
+  display: grid;
+  place-items: center;
+  flex: 0 0 40px;
+  height: 40px;
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 700;
+}
+.intro-note strong {
+  font-size: 14px;
+}
+.intro-note p {
+  margin: 6px 0 0;
+  color: #dceaff;
+  font-size: 13px;
+  line-height: 1.5;
+}
+.registration-card {
+  padding: 48px;
+}
+.section-kicker {
+  margin-bottom: 10px;
+  color: #3266ad;
+}
+.registration-page .form-header h2 {
+  margin: 0;
+  text-align: left;
+  color: #17243a;
+  font-size: 30px;
+  letter-spacing: -0.03em;
+}
+.form-header > p:last-child {
+  margin: 10px 0 28px;
+  color: #617087;
+  font-size: 14px;
+  line-height: 1.5;
+}
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+.field-wide {
+  grid-column: 1 / -1;
+}
+.registration-page .field label {
+  display: block;
+  margin: 0 0 8px;
+  color: #2d3c53;
+  font-size: 13px;
+  font-weight: 700;
+}
+.registration-page .field input,
+.registration-page .field select {
+  width: 100%;
+  min-height: 48px;
+  margin: 0;
+  padding: 12px 14px;
+  border: 1px solid #cdd7e4;
+  border-radius: 10px;
+  background: #fbfcfe;
+  color: #17243a;
+  font: inherit;
+  font-size: 14px;
+}
+.registration-page .field input::placeholder {
+  color: #8a98aa;
+}
+.registration-page .field select {
+  cursor: pointer;
+}
+.registration-page .field input:focus,
+.registration-page .field select:focus {
+  outline: 3px solid #c8dcfa;
+  outline-offset: 1px;
+  border-color: #3266ad;
+  background: #fff;
+}
+.field small {
+  display: block;
+  margin-top: 7px;
+  color: #617087;
+  font-size: 12px;
+  line-height: 1.4;
+}
+.form-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  margin-top: 28px;
+  padding-top: 24px;
+  border-top: 1px solid #e6ebf2;
+}
+.form-footer p {
+  margin: 0;
+  color: #617087;
+  font-size: 12px;
+  line-height: 1.5;
+}
+.registration-page .form-footer button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  width: auto;
+  min-width: 155px;
+  margin: 0;
+  padding: 14px 20px;
+  border: 0;
+  border-radius: 10px;
+  background: #245cac;
+  color: #fff;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.registration-page .form-footer button:hover {
+  background: #194b91;
+}
+.registration-page .form-footer button:focus-visible {
+  outline: 3px solid #8eb7f0;
+  outline-offset: 3px;
+}
+@media (max-width: 720px) {
+  body.registration-page {
+    padding: 18px;
+  }
+  .registration-shell {
+    grid-template-columns: 1fr;
+  }
+  .registration-intro {
+    gap: 30px;
+    padding: 32px;
+  }
+  .registration-card {
+    padding: 32px;
+  }
+}
+@media (max-width: 480px) {
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+  .field-wide {
+    grid-column: auto;
+  }
+  .form-footer {
+    align-items: stretch;
+    flex-direction: column;
+  }
+  .registration-page .form-footer button {
+    width: 100%;
+  }
 }
